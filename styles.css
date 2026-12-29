@@ -1022,3 +1022,41 @@ body {
     transition: none;
   }
 }
+@media (max-width: 640px) {
+.quiz-footer-row {
+flex-wrap: nowrap;
+gap: 6px;
+}
+
+.quiz-nav {
+flex-wrap: nowrap;
+gap: 6px;
+flex: 1;
+min-width: 0;
+}
+
+.quiz-footer-row > .btn,
+.quiz-nav .btn {
+flex: 1 1 0;
+min-width: 0;
+padding: 10px 6px;
+font-size: 13px;
+border-radius: 12px;
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
+}
+
+.btn-skip {
+padding: 10px 6px;
+gap: 0;
+}
+
+.btn-skip .skip-main {
+font-size: 13px;
+}
+
+.btn-skip .skip-note {
+display: none; /* убираем мелкую подпись, если есть */
+}
+}
