@@ -458,7 +458,6 @@ function trackLinks(track) {
   const query = encodeURIComponent(`${track.artist} ${track.title}`);
   return {
     yandex: `https://music.yandex.ru/search?text=${query}`,
-    youtube: `https://www.youtube.com/results?search_query=${query}`,
     vk: `https://vk.com/audio?q=${query}`,
   };
 }
@@ -530,7 +529,6 @@ function renderQuiz() {
           <div class="quiz-nav">
             <button type="button" class="btn btn-skip" data-action="skip">
               <span class="skip-main">Пропустить</span>
-              <span class="skip-note">не влияет на результат</span>
             </button>
             <button type="button" class="btn" data-action="next"${current ? '' : ' disabled'}>${isLast ? 'Получить плейлист' : 'Далее'}</button>
           </div>
