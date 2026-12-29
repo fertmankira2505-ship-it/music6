@@ -472,7 +472,7 @@ function renderIntro() {
         <p class="intro-lead">Короткий тест поможет собрать плейлист, подходящий именно вам.</p>
         <ul class="feature-list">
           <li><span class="dot" aria-hidden="true"></span>Без регистрации</li>
-          <li><span class="dot" aria-hidden="true"></span>Ответы не покидают браузер</li>
+          <li><span class="dot" aria-hidden="true"></span>Ответы не покидают приложение</li>
           <li><span class="dot" aria-hidden="true"></span>Можно пропускать вопросы</li>
         </ul>
         <div class="intro-actions">
