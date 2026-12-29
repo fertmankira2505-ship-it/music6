@@ -530,7 +530,7 @@ function renderQuiz() {
             <button type="button" class="btn btn-skip" data-action="skip">
               <span class="skip-main">Пропустить</span>
             </button>
-            <button type="button" class="btn" data-action="next"${current ? '' : ' disabled'}>${isLast ? 'Получить плейлист' : 'Далее'}</button>
+            <button type="button" class="btn" data-action="next"${current ? '' : ' disabled'}>${isLast ? 'Плейлист' : 'Далее'}</button>
           </div>
         </div>
       </div>
@@ -559,7 +559,6 @@ function renderResult() {
           </div>
           <div class="track-links">
             <a href="${links.yandex}" target="_blank" rel="noopener noreferrer" title="Найти в Яндекс Музыке">Яндекс</a>
-            <a href="${links.youtube}" target="_blank" rel="noopener noreferrer" title="Найти на YouTube">YouTube</a>
             <a class="vk" href="${links.vk}" target="_blank" rel="noopener noreferrer" title="Найти в VK Музыке">VK</a>
           </div>
         </li>`;
